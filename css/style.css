@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.ul {
+  display: flex;
+  align-items: center;
+  padding-top: 71px;
+  justify-content: center;
+}
+
+.li:not(:last-child) {
+  margin-right: 99px;
+}
+
+.a {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 19px;
+  color: #7D7D7D;
+  transition: color 350ms linear;
+}
+
+.a:hover {
+  color: #03A9F4;
+  cursor: pointer;
+}
